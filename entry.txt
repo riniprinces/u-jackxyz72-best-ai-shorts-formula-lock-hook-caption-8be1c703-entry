@@ -1,0 +1,1 @@
+H:06:00 alarm,phone wallet up;'AI farmed while I slept-how much?' total hidden|C:word-by-word,bold sans,centre-low,hl $/times/verbs|R:0-2 hook,2-10 moves 02:00/03:30/05:00,10-20 1 fail,20-30 balance+Q 2moro|T:CapCut caps,ElevenLabs VO,9:16,cuts 1.5x|S:same H/C,open loop carries
